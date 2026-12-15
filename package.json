@@ -1,1 +1,14 @@
-
+{
+  "name": "klipkart-backend",
+  "version": "1.2.0",
+  "description": "KlipKart backend with GitLab CI/CD to Railway deployment, Super Admin control, Marketplace reminders, anti-fake coins, and daily withdrawal limits",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "remind": "node -e \"console.log('KlipKart Reminder: Check Marketplace monthly ($4/$5) & yearly ($80/$100) plans, seller/shopper/shipper registrations, anti-fake coin checks, and daily withdrawal limits.')\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
